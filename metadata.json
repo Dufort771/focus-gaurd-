@@ -1,0 +1,5 @@
+{
+  "name": "FocusGuard AI",
+  "description": "An AI-powered focus assistant that locks your session and requires proof of productivity to unlock.",
+  "requestFramePermissions": ["camera", "fullscreen"]
+}
